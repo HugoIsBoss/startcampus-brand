@@ -85,6 +85,30 @@ Recomendação de capa: usar `StartCampus_Horizontal_RGB_Full_Color.png` (versã
 cores) quando o canto onde assenta o logo tem fundo suficientemente claro; caso o
 fundo seja escuro, `..._White.png`.
 
+## Logos das empresas do grupo
+
+Logos das empresas e entidades do grupo Start Campus (ficheiros na raiz do repo,
+prefixo `Company_Logo_`). Todos PNG com fundo transparente, **605x312 px (rácio
+1.94:1, h/w = 0.516)**, com a legenda "A Start Campus company". São versões para
+**fundos claros** (texto escuro). Usar quando o pedido mencionar uma destas
+empresas ou um edifício (ex.: "logo do DC01"), por exemplo em slides de pipeline,
+capas de edifício, assinaturas e cards. Aplicar a regra anti-distorção:
+`altura = largura x 0.516`. Não existe ficheiro para o DC03 (ainda não fornecido).
+
+| Ficheiro | Empresa / entidade |
+|----------|--------------------|
+| `Company_Logo_Bocage.png` | Bocage |
+| `Company_Logo_SC_Infra-ManCo.png` | SC Infra-ManCo |
+| `Company_Logo_Start_Energy.png` | Start Energy |
+| `Company_Logo_SC_DC01.png` | SC DC01 |
+| `Company_Logo_SC_DC02.png` | SC DC02 |
+| `Company_Logo_SC_DC04.png` | SC DC04 |
+| `Company_Logo_SC_DC05.png` | SC DC05 |
+| `Company_Logo_SC_DC06.png` | SC DC06 |
+| `Company_Logo_SC_DC07.png` | SC DC07 |
+| `Company_Logo_Caminho_Prioritario.png` | Caminho Prioritário |
+| `Company_Logo_Atlantic.png` | Atlantic |
+
 ## Rácios e dimensionamento de imagens (evitar esticar)
 
 Rácios nativos das imagens de conteúdo:
