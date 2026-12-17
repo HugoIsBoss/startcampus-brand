@@ -42,7 +42,7 @@ Logo Start Campus à esquerda, separador vertical, "Strictly private and confide
 
 This document and any files transmitted with it are the property of Start Campus. All rights, including without limitation copyright, are reserved. This document contains information that may be confidential and may also be privileged. It is for the exclusive use of the intended recipient(s) and for the purpose indicated in it. This document and any files transmitted with it do not constitute any form of commitment by Start Campus, they are solely for your information and should not be relied upon for any effects. No liability whatsoever (including negligence or otherwise) is accepted by Start Campus or any of its affiliates, directors, officers, employees, representatives or advisers in relation to any information or opinion contained herein.
 
-Start Campus is registered in Portugal, with number 515949841. Main office address is: START – Sines TransAtlantic Renewable & Technology Campus, S.A., Av. Eng. Duarte Pacheco, Tower 1, Floor 13, 1070-100 Lisboa, Portugal
+Start Campus is registered in Portugal, with number 515949841. Main office address is: START – Sines TransAtlantic Renewable & Technology Campus, S.A., Av. Eng. Duarte Pacheco, Tower 1, Floor 13, 1070-101 Lisboa, Portugal
 
 ## Tom e língua
 
@@ -117,11 +117,11 @@ capas de edifício, assinaturas e cards. Aplicar a regra anti-distorção:
 
 | Short name | Legal name | NIF | Address | Logo |
 |------------|------------|-----|---------|------|
-| START SA | START - Sines Transatlantic Renewable & Technology Campus, SA | 515949841 | Avenida Engenheiro Duarte Pacheco, Amoreiras Torre 1, 13º andar, 1070-100 Lisboa | `StartCampus_Horizontal_RGB_Full_Color.png` (original) |
-| Start Campus Services SA | Start Campus Services SA | 519757360 | Avenida Engenheiro Duarte Pacheco, Amoreiras Torre 1, 13º andar, 1070-100 Lisboa | `StartCampus_Horizontal_RGB_Full_Color.png` (original) |
-| Energy | Start Campus Energy Unipessoal Lda | 517347016 | Avenida Engenheiro Duarte Pacheco, Amoreiras Torre 1, 13º andar, 1070-100 Lisboa | `Company_Logo_Start_Energy.png` |
-| Bocage | BOCAGE DATA HUB, S.A. | 518473260 | Avenida Engenheiro Duarte Pacheco, Amoreiras Torre 1, 13º andar, 1070-100 Lisboa | `Company_Logo_Bocage.png` |
-| Atlantic | Atlantic DC, SA | 518760413 | Avenida Engenheiro Duarte Pacheco, Amoreiras Torre 1, 13º andar, 1070-100 Lisboa | `Company_Logo_Atlantic.png` |
+| START SA | START - Sines Transatlantic Renewable & Technology Campus, SA | 515949841 | Avenida Engenheiro Duarte Pacheco, Amoreiras Torre 1, 13º andar, 1070-101 Lisboa | `StartCampus_Horizontal_RGB_Full_Color.png` (original) |
+| Start Campus Services SA | Start Campus Services SA | 519757360 | Avenida Engenheiro Duarte Pacheco, Amoreiras Torre 1, 13º andar, 1070-101 Lisboa | `StartCampus_Horizontal_RGB_Full_Color.png` (original) |
+| Energy | Start Campus Energy Unipessoal Lda | 517347016 | Avenida Engenheiro Duarte Pacheco, Amoreiras Torre 1, 13º andar, 1070-101 Lisboa | `Company_Logo_Start_Energy.png` |
+| Bocage | BOCAGE DATA HUB, S.A. | 518473260 | Avenida Engenheiro Duarte Pacheco, Amoreiras Torre 1, 13º andar, 1070-101 Lisboa | `Company_Logo_Bocage.png` |
+| Atlantic | Atlantic DC, SA | 518760413 | Avenida Engenheiro Duarte Pacheco, Amoreiras Torre 1, 13º andar, 1070-101 Lisboa | `Company_Logo_Atlantic.png` |
 | SIN01 | Sines Campus DC01, SA | 518776530 | START CAMPUS LOTE 1 ZONA C1 1 ZILS, 7520-318 SINES | `Company_Logo_SC_DC01.png` |
 | SIN04 | Sines Campus DC04, SA | 519125541 | START CAMPUS LOTE 1 ZONA C1 1 ZILS, 7520-318 SINES | `Company_Logo_SC_DC04.png` |
 | SIN05 | Sines Campus DC05, SA | 519130790 | START CAMPUS LOTE 1 ZONA C1 1 ZILS, 7520-318 SINES | `Company_Logo_SC_DC05.png` |
