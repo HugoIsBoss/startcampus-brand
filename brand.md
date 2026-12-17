@@ -108,6 +108,8 @@ capas de edifício, assinaturas e cards. Aplicar a regra anti-distorção:
 | `Company_Logo_SC_DC07.png` | SC DC07 |
 | `Company_Logo_Caminho_Prioritario.png` | Caminho Prioritário |
 | `Company_Logo_Atlantic.png` | Atlantic |
+| `Company_Logo_CLS.png` | CLS |
+| `Company_Logo_C2.png` | C2 |
 
 ## Rácios e dimensionamento de imagens (evitar esticar)
 
