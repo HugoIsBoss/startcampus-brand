@@ -89,27 +89,48 @@ fundo seja escuro, `..._White.png`.
 
 Logos das empresas e entidades do grupo Start Campus (ficheiros na raiz do repo,
 prefixo `Company_Logo_`). Todos PNG com fundo transparente, **605x312 px (rácio
-1.94:1, h/w = 0.516)**, com a legenda "A Start Campus company". São versões para
+1.94:1, h/w = 0.516)** (icon frame with lightning bolt + company name, no tagline). São versões para
 **fundos claros** (texto escuro). Usar quando o pedido mencionar uma destas
 empresas ou um edifício (ex.: "logo do DC01"), por exemplo em slides de pipeline,
 capas de edifício, assinaturas e cards. Aplicar a regra anti-distorção:
-`altura = largura x 0.516`. Não existe ficheiro para o DC03 (ainda não fornecido).
+`altura = largura x 0.516`. Only the companies in the "Legal entities" table below exist. The logos **SC DC02, Caminho Prioritário and SC Infra-ManCo** have no legal entity: do not use them for documents.
 
 | Ficheiro | Empresa / entidade |
 |----------|--------------------|
 | `Company_Logo_Bocage.png` | Bocage |
-| `Company_Logo_SC_Infra-ManCo.png` | SC Infra-ManCo |
+| `Company_Logo_SC_Infra-ManCo.png` | SC Infra-ManCo (no legal entity - unused) |
 | `Company_Logo_Start_Energy.png` | Start Energy |
 | `Company_Logo_SC_DC01.png` | SC DC01 |
-| `Company_Logo_SC_DC02.png` | SC DC02 |
+| `Company_Logo_SC_DC02.png` | SC DC02 (no legal entity - unused) |
 | `Company_Logo_SC_DC04.png` | SC DC04 |
 | `Company_Logo_SC_DC05.png` | SC DC05 |
 | `Company_Logo_SC_DC06.png` | SC DC06 |
 | `Company_Logo_SC_DC07.png` | SC DC07 |
-| `Company_Logo_Caminho_Prioritario.png` | Caminho Prioritário |
+| `Company_Logo_Caminho_Prioritario.png` | Caminho Prioritário (no legal entity - unused) |
 | `Company_Logo_Atlantic.png` | Atlantic |
 | `Company_Logo_CLS.png` | CLS |
 | `Company_Logo_C2.png` | C2 |
+
+## Legal entities (which company is the document for?)
+
+**Before creating any document (Word, PowerPoint, Excel...), ask which company it is for.** The logo and the footer change per entity. Use the entity's logo from the table, and in the footer put its legal name, NIF and registered address; phone and general email stay the standard ones. START SA and Start Campus Services SA use the original Start Campus logo (`StartCampus_Horizontal_RGB_Full_Color.png`); every other entity uses its own `Company_Logo_*.png`.
+
+| Short name | Legal name | NIF | Address | Logo |
+|------------|------------|-----|---------|------|
+| START SA | START - Sines Transatlantic Renewable & Technology Campus, SA | 515949841 | Avenida Engenheiro Duarte Pacheco, Amoreiras Torre 1, 13º andar, 1070-100 Lisboa | `StartCampus_Horizontal_RGB_Full_Color.png` (original) |
+| Start Campus Services SA | Start Campus Services SA | 519757360 | Avenida Engenheiro Duarte Pacheco, Amoreiras Torre 1, 13º andar, 1070-100 Lisboa | `StartCampus_Horizontal_RGB_Full_Color.png` (original) |
+| Energy | Start Campus Energy Unipessoal Lda | 517347016 | Avenida Engenheiro Duarte Pacheco, Amoreiras Torre 1, 13º andar, 1070-100 Lisboa | `Company_Logo_Start_Energy.png` |
+| Bocage | BOCAGE DATA HUB, S.A. | 518473260 | Avenida Engenheiro Duarte Pacheco, Amoreiras Torre 1, 13º andar, 1070-100 Lisboa | `Company_Logo_Bocage.png` |
+| Atlantic | Atlantic DC, SA | 518760413 | Avenida Engenheiro Duarte Pacheco, Amoreiras Torre 1, 13º andar, 1070-100 Lisboa | `Company_Logo_Atlantic.png` |
+| SIN01 | Sines Campus DC01, SA | 518776530 | START CAMPUS LOTE 1 ZONA C1 1 ZILS, 7520-318 SINES | `Company_Logo_SC_DC01.png` |
+| SIN04 | Sines Campus DC04, SA | 519125541 | START CAMPUS LOTE 1 ZONA C1 1 ZILS, 7520-318 SINES | `Company_Logo_SC_DC04.png` |
+| SIN05 | Sines Campus DC05, SA | 519130790 | START CAMPUS LOTE 1 ZONA C1 1 ZILS, 7520-318 SINES | `Company_Logo_SC_DC05.png` |
+| SIN06 | Sines Campus DC06, SA | 519130839 | START CAMPUS LOTE 1 ZONA C1 1 ZILS, 7520-318 SINES | `Company_Logo_SC_DC06.png` |
+| SIN07 | Sines Campus DC07, SA | 519509463 | START CAMPUS LOTE 1 ZONA C1 1 ZILS, 7520-318 SINES | `Company_Logo_SC_DC07.png` |
+| C2 | Sines Campus C2, SA | 519689356 | START CAMPUS LOTE 1 ZONA C1 1 ZILS, 7520-318 SINES | `Company_Logo_C2.png` |
+| CLS | Sines Campus CLS, SA | 519689330 | START CAMPUS LOTE 1 ZONA C1 1 ZILS, 7520-318 SINES | `Company_Logo_CLS.png` |
+
+There are no entities for SIN02 or SIN03. Supplier-invoice emails are intentionally not listed here.
 
 ## Rácios e dimensionamento de imagens (evitar esticar)
 
