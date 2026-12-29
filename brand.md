@@ -6,14 +6,16 @@ Fonte única de verdade para a marca Start Campus em documentos, apresentações
 
 | Papel | Hex |
 |-------|-----|
-| Verde escuro (fundo) | #0A3638 |
-| Verde primário (destaques) | #00C159 |
+| Verde escuro (fundo) | #183538 |
+| Verde primário (destaques) | #12BD64 |
 | Verde conector (linhas) | #12BD64 |
 | Quase-preto (corpo de texto) | #272726 |
 | Branco | #FFFFFF |
 | Cinza claro (fundos de painel) | #EDEBEB |
 | Lavanda subtil (painéis leves) | #F4F4FF |
 | Cinza rodapé (confidencialidade) | #7F7F7F |
+
+**Só em apresentações (PowerPoint):** verde escuro `#0A3638` e verde destaque `#00C159`. Em tudo o resto usar as cores da tabela.
 
 Paleta intencionalmente estreita: verde escuro + verde vivo + quase-preto + branco. Nunca usar azuis, laranjas ou roxos genéricos.
 
@@ -32,7 +34,7 @@ Paleta intencionalmente estreita: verde escuro + verde vivo + quase-preto + bran
 
 ## Convenção de títulos
 
-Palavras-chave, números e afirmações de marca a verde (#00C159); palavras de ligação a quase-preto (#272726).
+Palavras-chave, números e afirmações de marca a verde (#12BD64); palavras de ligação a quase-preto (#272726).
 
 ## Rodapé padrão
 
@@ -304,7 +306,7 @@ infográfico/documento à direita.
 Campos autofill: `title`, `body`, `button_text`, `document_image` (imagem).
 
 ### Layout E - Announcement com logos de parceiros (fundo escuro)
-Fundo `#0A3638`/preto, logo SC branco, título verde+branco, ícones decorativos
+Fundo `#183538`/preto, logo SC branco, título verde+branco, ícones decorativos
 verdes, logos de parceiros no rodapé. Logos de parceiros NÃO estão no repo -
 fornecidos pelo utilizador.
 
